@@ -1,0 +1,121 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+
+    background:
+        linear-gradient(rgba(3, 10, 25, 0.75),
+                        rgba(3, 10, 25, 0.85)),
+        url("station.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI',
+        Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans',
+        'Helvetica Neue', sans-serif;
+
+    font-weight: bold;
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 32px;
+    color: white;
+}
+
+h2 {
+    font-size: 65px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #ffad24;
+}
+
+button {
+    border: none;
+    padding: 13px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.15);
+}
+
+#increment-btn {
+    background: #f59e0b;
+    color: #142033;
+}
+
+#save-btn {
+    background: #087f68;
+    color: white;
+}
+
+#decrement-btn {
+    background: #263f60;
+    color: white;
+}
+
+.counter-card {
+    width: 100%;
+    max-width: 450px;
+    padding: 35px 25px;
+    background: rgba(5, 15, 35, 0.94);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+#save-el {
+    color: #e2e8f0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+    .counter-card {
+        padding: 25px 15px;
+    }
+
+    button {
+        width: 100%;
+    }
+    .profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.profile img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #f5a623;
+}
+
+.profile span {
+    color: #e2e8f0;
+    font-size: 14px;
+}
+}
